@@ -24,3 +24,6 @@ The Zafritech SE is designed to be modular; consisting of core modules and funct
 
 
 ### 4.1.3 Projects Core Component
+
+
+## 4.2 1Concept of Execution
