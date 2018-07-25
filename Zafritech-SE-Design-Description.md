@@ -62,4 +62,7 @@ This section shall contain:
 1. Traceability from each requirement to the software units, modules, procedures etc. to which it is allocated.
 
 # 7 NOTES
+This section shall contain any general information that aids in understanding this document (e.g., background information, glossary, rationale).
 
+## 7.1 Abbreviations and acronyms
+This section shall contain an alphabetical listing of all acronyms, abbreviations, and their meanings as used in this document and a list of any terms and definitions needed to understand this document.
