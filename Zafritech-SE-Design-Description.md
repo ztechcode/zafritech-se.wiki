@@ -58,8 +58,8 @@ The Zafritech SE is designed to be modular; consisting of core modules and funct
 # 6 REQUIREMENTS TRACEABILITY
 This section shall contain:
 
-a. Traceability from each software unit identified in this SDD to the requirements allocated to it. (Alternatively, this traceability may be provided in 4.1 and 5)
-b. Traceability from each requirement to the software units, modules, procedures etc. to which it is allocated.
+1. Traceability from each software unit identified in this SDD to the requirements allocated to it. (Alternatively, this traceability may be provided in 4.1 and 5)
+1. Traceability from each requirement to the software units, modules, procedures etc. to which it is allocated.
 
 # 7 NOTES
 
