@@ -6,7 +6,7 @@ This document applies to the Zafritech Systems Engineering (Zafritech SE) applic
 The Zafritech SE is designed to be modular; consisting of core modules and functions specific modules, referred to as applications. Core modules are not optional in any installation of Zafritech SE and they take care of generic functions like user management, database connections, just name name a few. Applications on the other hand can be turned on and off for any particular installation's needs.
 
 ## Document Overview
-The document Overview will be completed when the rest of the document has been completed.
+`The document Overview will be completed when the rest of the document has been completed.`
 
 # REFERENCED DOCUMENTS
 
