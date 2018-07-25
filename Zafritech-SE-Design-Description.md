@@ -31,4 +31,21 @@ The Zafritech SE is designed to be modular; consisting of core modules and funct
 
 ## 4.3 Interface Design
 
+### 4.3.1 Interface identification and diagrams
 
+
+### 4.3.x (Unique identifier of interface)
+
+
+### 4.3.y (Unique identifier of interface)
+
+
+# 5 SYSTEM DETAILED DESIGN
+
+## 5.1 Module M1
+
+
+## 5.2 Module M2
+
+
+## 5.x Module Mx
