@@ -14,3 +14,8 @@ The Zafritech SE is designed to be modular; consisting of core modules and funct
 # SYSTEM-WIDE DESIGN DECISIONS
 
 # SYSTEM ARCHITECTURAL DESIGN
+## System Components
+
+
+### Component 1
+
