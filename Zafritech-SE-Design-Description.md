@@ -14,7 +14,7 @@ The Zafritech SE is designed to be modular; consisting of core modules and funct
 # 3 SYSTEM-WIDE DESIGN DECISIONS
 
 # 4 SYSTEM ARCHITECTURAL DESIGN
-
+![System Architecture](https://www.xoriant.com/blog/wp-content/uploads/2016/03/Microservices-in-GI-2.png)
 
 ## 4.1 Core System Components
 ### 4.1.1 User Management and Access Control
